@@ -9,7 +9,7 @@ export default async (request, context) => {
 
   if (country === "FR") {
     return Response.redirect(
-      `https://www.onthatass-deals.com/Q2S9MT/93BZXZ/?sub1=${encodedName}`,
+      `https://www.onthatass-deals.com/Q2S9MT/HHTSLW/?sub1=${encodedName}`,
       302
     );
   }
